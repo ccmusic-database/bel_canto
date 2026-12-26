@@ -50,7 +50,6 @@ jobs:
 
       # Step 5: 更新 MS Studio SDK
       - name: Check ModelScope Studio SDK Update
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         uses: worm-holes/upd-ms-studio-sdk-action@main
         with:
           token: ${{ secrets.MS_TOKEN }}
